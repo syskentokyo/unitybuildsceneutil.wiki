@@ -19,8 +19,8 @@ Build***でそれぞれ設定ファイルを使い、ビルドを行います。
   * BuildDevelopment3
 
 * 各ユーザごと(設定ファイルがgitにプッシュされないため）
-  * BuildRelease
-  * BuildAdhoc1
-  * BuildAdhoc2 
+  * BuildPrivate1
+  * BuildPrivate2
+  * BuildPrivate3 
 
 
