@@ -26,6 +26,74 @@
 
 ## 設定ファイル
 
+<img width="729" alt="設定ファイル" src="https://user-images.githubusercontent.com/6370321/228622730-18656b62-2aa2-439c-a922-a34012b94cbb.png">
+
+
+* プラットフォーム共通設定
+  * Unity標準のビルド設定と同じ項目    
+    * IsClearBuildCache
+    * IsDevelopmentBuild
+    * IsConnectWithProfiler
+    * IsDeepProfiling
+    * IsAllowDebugging
+  * SaveDirectoryPreName: 自動作成フォルダの接頭語
+  * SaveAppName:アプリケーションファイルとして保存するときのファイル名
+  * SaveDirectoryType: ビルド時に自動でフォルダをつくるかの設定
+    * Auto Create Date Dir: 日時でフォルダ作成します
+    * OverwriteLastDir: 前回のフォルダに上書きします
+    * OverwriteSelectDir: ビルドごとにフォルダを選びます
+
+* ユーザオリジナル処理
+ユーザオリジナル処理をビルド前、ビルド後に挟むことができます。
+また、オリジナル処理に渡すパラメータとして文字列or独自設定ファイルを渡せます。
+
+
+* マクロ定義
+Define定義を設定できます。
+
+* シーン
+ビルド対象とするシーンを設定します
+
+* プラットフォーム別
+  * Windows,Mac,Android,IOS共通項目
+    * IsAutoOpenDirecotryAfterBuild: ビルド後に保存したフォルダを開く
+    * IsAutoRunAfterBuild: ビルド後に自動実行します。
+
+  * Android
+    * Is Overwritten Build App Bundle: AppBudle形式でビルド
+    * Is Overwritten AppID: アプリのIDを上書きするか
+      * Overwritten AppID: 上書きするアプリのID
+    * Is Overwritten Keystore Config: Keystore系の上書きするか
+      * Overwritten Keystore Name:
+      * Overwritten Keystore Pass: パスワード
+      * Overwritten Keystore Key Alias Name:
+      * Overwritten Keystore Key Alias Pass: パスワード
+
+
+  * iOS
+    * Is Overwritten App ID And TeamID: アプリID、チームIDを上書きするか
+      * Overwritten App ID: 上書きするアプリID
+      * Overwritten TeamID: 上書きするチームID
+
+
+
+
+
+## ユーザリジナル処理
+
+<img width="483" alt="ユーザオリジナル処理" src="https://user-images.githubusercontent.com/6370321/228627609-079fdee4-2c04-43fe-b012-3b29b1fc10a1.png">
+
+Assets > SyskenTlib > BuildSceneUtil > Editor > UserCustomProcess > UserCustomProcessManager.cs
+に、オリジナル処理を記載できます
+
+オリジナル設定ファイルは、右クリックメニューから、BaseuserOriginaConfigで作成できます。
+作成後、ビルド設定ファイルのUserOriginalConfigに紐付けてください。
+
+
+
+
+
+
 
 
 
@@ -36,6 +104,7 @@
 
 UnityのFileメニューの下にあります。
 Build***でそれぞれ設定ファイルを使い、ビルドを行います。
+最初に１度だけ、ビルド結果保存先の親フォルダを決めます
 
 * Unityプロジェクト共通
   * BuildRelease
