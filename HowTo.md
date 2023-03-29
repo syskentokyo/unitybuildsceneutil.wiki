@@ -91,10 +91,16 @@ Assets > SyskenTlib > BuildSceneUtil > Editor > UserCustomProcess > UserCustomPr
 
 
 
+## サブメニュー
 
+<img width="449" alt="サブメニュー" src="https://user-images.githubusercontent.com/6370321/228632712-9e1406ed-85f4-4a8d-ad71-9d2b0f120b80.png">
 
-
-
+* OpenLastDiretory: 最後にビルドした先を開く
+* LogOutPutLastBuildInfo: 最後にビルドした情報を出力
+* FindRootConfig: プロジェクト共通の設定ファイルを束ねるファイルの場所を表示する
+* FindRootPrivateConfig: 個人の設定ファイルを束ねるファイルの場所を表示する
+* AutoCreatePrivateConfig: 個人用のビルド設定ファイルを作成する
+* ReSelectBuildTargetDirectory: ビルド保存先の親フォルダを選び直します。
 
 
 ## ビルドの仕方
@@ -104,7 +110,10 @@ Assets > SyskenTlib > BuildSceneUtil > Editor > UserCustomProcess > UserCustomPr
 
 UnityのFileメニューの下にあります。
 Build***でそれぞれ設定ファイルを使い、ビルドを行います。
+
+
 最初に１度だけ、ビルド結果保存先の親フォルダを決めます
+もう１度選ぶのは、サブメニューから行うことができます
 
 * Unityプロジェクト共通
   * BuildRelease
