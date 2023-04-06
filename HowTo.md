@@ -1,6 +1,6 @@
 # 更新・対象バージョン
 
-ver1.0.0
+ver2.0.0
 
 # 使い方
 
@@ -45,6 +45,13 @@ ver1.0.0
     * OverwriteLastDir: 前回のフォルダに上書きします
     * OverwriteSelectDir: ビルドごとにフォルダを選びます
 
+
+* アプリ内定義
+  * アプリ実行中に参照できる定義があるコンフィグを指定します。
+  * ビルドじに指定した定義に入れ替えます。
+  * アプリ定義ファイルは、Assets > SyskenTlib > AppConfig > ConfigMaster に多数の設定ファイルが入ってます。
+
+
 * ユーザオリジナル処理
 ユーザオリジナル処理をビルド前、ビルド後に挟むことができます。
 また、オリジナル処理に渡すパラメータとして文字列or独自設定ファイルを渡せます。
@@ -78,8 +85,33 @@ Define定義を設定できます。
       * Overwritten TeamID: 上書きするチームID
 
 
+## アプリ内定義ファイルについて
 
+* Assets > SyskenTlib > AppConfig > ConfigMaster にアプリ実行中にアクセスできる設定ファイルが入っています。
 
+ * ReleaseAppConfig
+ * Adhoc1AppConfig
+ * Adhoc2AppConfig
+ * Development1AppConfig
+ * Development2AppConfig
+ * Development3AppConfig
+ * Private1AppConfig
+ * Private2AppConfig
+
+* UnityEditorAppConfig
+  * これは、ダミーの定義です。
+
+* AppRootConfig
+  * これは、設定ファイルをアプリ実行中二参照するときに、設定ファイルへ経由するためのファイルです
+  * 編集しないでください
+
+### 使い方
+
+1. AppConfigManager.prefabをシーンに追加します
+2. AppConfigManager.instance.GetCurrentConfig().メソッド名で、設定ファイルに書かれた定義を読み取れます
+
+### 編集
+* 定義を追加するには、AppConfig.csに変数やメソッドを追加してください。
 
 ## ユーザリジナル処理
 
