@@ -163,7 +163,7 @@ Build***でそれぞれ設定ファイルを使い、ビルドを行います。
   * BuildDevelopment2
   * BuildDevelopment3
 
-* 各ユーザごと(設定ファイルがgitにプッシュされないため）
+* 各ユーザごと
   * BuildPrivate1
   * BuildPrivate2
   * BuildPrivate3 
