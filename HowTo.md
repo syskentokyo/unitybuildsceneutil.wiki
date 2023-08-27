@@ -1,16 +1,15 @@
 # 更新・対象バージョン
 
-ver2.0.0
+ver2.1.0
 
 # 使い方
 
 ## 導入
 
-<img width="449" alt="サブメニュー" src="https://user-images.githubusercontent.com/6370321/228617756-77dbfaf1-2943-4f79-a768-31e5563e2d78.png">
+![スクリーンショット 2023-08-27 17 17 59](https://github.com/syskentokyo/unitybuildsceneutil/assets/6370321/4aac5a43-c2ab-42d5-b140-efef7193ab43)
 
 
 1. UnityPackageインポート
-2. SyskenTLib > CustomBuild > AutoCreatePrivateConfigを押してください。個人設定ファイルを作成します
 
 
 ## 設定ファイルの保存先
