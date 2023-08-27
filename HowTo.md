@@ -13,17 +13,21 @@ ver2.1.0
 
 
 ## 設定ファイルの保存先
-<img width="493" alt="個人用設定ファイル" src="https://user-images.githubusercontent.com/6370321/228618268-cda54704-b874-4bc2-876f-c9109220bfaf.png">
-<img width="493" alt="共通設定ファイル" src="https://user-images.githubusercontent.com/6370321/228618274-c6ab4299-cc51-4c54-ab93-231cede156f6.png">
+
+
+![Uploading スクリーンショット 2023-08-27 17.21.48.png…]()
+
+
+
+
 
 * プロジェクト共有する設定ファイル
-  * 設置場所は、Assets > SyskenTlib > BuildSceneUtil > Editor > 0_CommonConfig
+  * 設置場所は、Assets > Config > BuildConfig > Editor > 0_CommonConfig
     * ReleaseConfigとDebugフォルダに入っているファイルが設定ファイルとなります 
 
 * 各個人用設定ファイル
-  * 設置場所は、Assets > SyskenTlib > BuildSceneUtil > Editor > 1_PrivateConfig
+  * 設置場所は、Assets > Config > BuildConfig > Editor > 1_PrivateConfig
     * Private1BuildConfig ~ Private3BuildConfigファイルが設定ファイルとなります
-    * このファイルは、Gitのプッシュ対象になっていません。
 
 ## 設定ファイル
 
@@ -126,7 +130,10 @@ Assets > SyskenTlib > BuildSceneUtil > Editor > UserCustomProcess > UserCustomPr
 
 ## サブメニュー
 
-<img width="449" alt="サブメニュー" src="https://user-images.githubusercontent.com/6370321/228632712-9e1406ed-85f4-4a8d-ad71-9d2b0f120b80.png">
+
+![スクリーンショット 2023-08-27 17 17 59](https://github.com/syskentokyo/unitybuildsceneutil/assets/6370321/3d6d04ea-03e1-47e6-9d37-81dc923c7273)
+
+
 
 * OpenLastDiretory: 最後にビルドした先を開く
 * LogOutPutLastBuildInfo: 最後にビルドした情報を出力
